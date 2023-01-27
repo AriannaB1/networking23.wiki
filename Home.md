@@ -8,3 +8,6 @@ In this lab I checked to make sure my network connectivity worked. the command i
 Entry 2: Lab 2-1
 
 In this lab I used packet tracer to deploy and cable network devices, and then I used those devices to send a ping between two of them. Important things I learned in this lab are how to use packet tracer for cabling devices and how to send a ping through those devices. I did not run into any problems during this lab. 
+
+Entry 3: Lab 2-2
+
