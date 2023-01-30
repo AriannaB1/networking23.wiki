@@ -11,3 +11,4 @@ In this lab I used packet tracer to deploy and cable network devices, and then I
 
 Entry 3: Lab 2-2
 
+In this lab I used the command prompt and Wireshark to ping addresses and capture packets from those pings. A useful thing I learned in this lab is how to capture packets with Wireshark. To find a MAC address you have to open the command prompt and type "ipconfig/all". The only problems I had with this lab is that I forgot my password to log in, to fix this I just made a new Kali VM and saved the password on my phone. The other issue I had was I could answer the question about finding the MAC address of the NIC. I even tried to search how to do it and I am still confused.
