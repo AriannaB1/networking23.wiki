@@ -24,3 +24,7 @@ In this lab I pinged different IPs and examined the responses from the different
 Entry 6: Lab 4-1
 
 In this lab I used packet tracer to set up PCs, connect them to a switch, give them IP addresses and successfully pinged each PC. Important things to remember are how to set up PCs and switches in packet tracer, how to use the command prompt, and how to look up the mac address table which is "show mac-address-table". I did not run into any problems with this lab.
+
+Entry 7: Lab 4-2
+
+In this lab I used packet tracer to send packets in between the PCs and I saw the MAC addresses of the switch and the PCs. To set the gateway address of on workstation in  packet tracer you have to click on the PC you want, then you go to settings and fill in the default gateway line. To set the IP address and subnet mask on different interfaces of a multi-layer switch you have to click on the switch, click on on of the fast Ethernet tabs, and fill in the IP and subnet mask lines. I did not run into any problems.
