@@ -20,3 +20,7 @@ In this lab I analyzed captures for ARP packets. Some important commands to reme
 Entry 5: Lab 3-2
 
 In this lab I pinged different IPs and examined the responses from the different addresses. The only real issue I ran into with this lab is that I didn't have a partner to do the last steps with. 
+
+Entry 6: Lab 4-1
+
+In this lab I used packet tracer to set up PCs, connect them to a switch, give them IP addresses and successfully pinged each PC. Important things to remember are how to set up PCs and switches in packet tracer, how to use the command prompt, and how to look up the mac address table which is "show mac-address-table". I did not run into any problems with this lab.
