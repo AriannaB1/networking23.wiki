@@ -16,3 +16,7 @@ In this lab I used the command prompt and Wireshark to ping addresses and captur
 Entry 4: Lab 3-1
 
 In this lab I analyzed captures for ARP packets. Some important commands to remember would be "arp -d" which clears your arp cache. I did not run into any problems with this lab. 
+
+Entry 5: Lab 3-2
+
+In this lab I pinged different IPs and examined the responses from the different addresses. The only real issue I ran into with this lab is that I didn't have a partner to do the last steps with. 
