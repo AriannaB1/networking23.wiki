@@ -28,3 +28,7 @@ In this lab I used packet tracer to set up PCs, connect them to a switch, give t
 Entry 7: Lab 4-2
 
 In this lab I used packet tracer to send packets in between the PCs and I saw the MAC addresses of the switch and the PCs. To set the gateway address of on workstation in  packet tracer you have to click on the PC you want, then you go to settings and fill in the default gateway line. To set the IP address and subnet mask on different interfaces of a multi-layer switch you have to click on the switch, click on on of the fast Ethernet tabs, and fill in the IP and subnet mask lines. I did not run into any problems.
+
+Entry 8: Lab 5-1
+
+In this lab I used packet tracer to make and observe a routed network. I had to set up all of the PCs, the switch, and the router and then I gave all the PCs IPs and default gateways. Then I pinged PC0 to PC4 and got a response. When it comes to giving each PC its own IP address I started with 192.168.10.2 and for the default gateway I used 192.168.10.1 on PC0, then for the next two PCs I used 192.168.30.2 and 192.168.30.1 and 192.168.50.2 and 192.168.50.1. For the PC I had to ping I ended up using 192.168.20.2 and 192.168.20.1 because the router had the same IP address as that computer. When it comes to the last step of the lab I didn't do it because the sniffer would not connect to the switch. I tired everything I could think of and even tried to search up how to fix it and I could not figure it out. I also tried to see if it would connect to the hub but it also would not connect to that. 
