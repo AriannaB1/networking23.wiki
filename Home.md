@@ -35,3 +35,7 @@ In this lab I used packet tracer to build and observe a simple network with two 
 Entry 9: Lab 5-1
 
 In this lab I used packet tracer to make and observe a routed network. I had to set up all of the PCs, the switch, and the router and then I gave all the PCs IPs and default gateways. Then I pinged PC0 to PC4 and got a response. When it comes to giving each PC its own IP address I started with 192.168.10.2 and for the default gateway I used 192.168.10.1 on PC0, then for the next two PCs I used 192.168.30.2 and 192.168.30.1 and 192.168.50.2 and 192.168.50.1. For the PC I had to ping I ended up using 192.168.20.2 and 192.168.20.1 because the router had the same IP address as that computer. When it comes to the last step of the lab I didn't do it because the sniffer would not connect to the switch. I tired everything I could think of and even tried to search up how to fix it and I could not figure it out. I also tried to see if it would connect to the hub but it also would not connect to that. 
+
+Entry 10: Lab 5-2
+
+For some reason this lab gave me a really hard time and I could not figure out a way to fix it. I went through and followed all of the steps that the video had and nothing seemed to be wrong. Only one of the PDUs was successful, joyce1 to skiff1. Looked at all of the addresses, clocking speeds, default gateways, and subnet masks and none of the information appeared to be incorrect. All of the connections between the device's were green so I really do not know why it would not work. 
