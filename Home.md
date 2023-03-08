@@ -39,3 +39,7 @@ In this lab I used packet tracer to make and observe a routed network. I had to 
 Entry 10: Lab 5-2
 
 For some reason this lab gave me a really hard time and I could not figure out a way to fix it. I went through and followed all of the steps that the video had and nothing seemed to be wrong. Only one of the PDUs was successful, joyce1 to skiff1. Looked at all of the addresses, clocking speeds, default gateways, and subnet masks and none of the information appeared to be incorrect. All of the connections between the device's were green so I really do not know why it would not work. 
+
+Entry 11: Lab 7-1
+
+I could not figure this lab out because every time I tried to set a address for the gigabit connections on the routers it kept saying that it overlapped with the IP address on the first computer. I tried multiple different things that I thought may work but none of them did.
