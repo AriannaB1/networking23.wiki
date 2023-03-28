@@ -43,3 +43,7 @@ For some reason this lab gave me a really hard time and I could not figure out a
 Entry 11: Lab 7-1
 
 I could not figure this lab out because every time I tried to set a address for the gigabit connections on the routers it kept saying that it overlapped with the IP address on the first computer. I tried multiple different things that I thought may work but none of them did.
+
+Entry 12: Lab 10-1
+
+In this lab I used packet tracer to configure routers to use RIP version 2 so that the networks could ping each other. Then I used simulation mode to look at the packet details from one router to another. I did not run into any problems with this lab.
