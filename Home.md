@@ -47,3 +47,9 @@ I could not figure this lab out because every time I tried to set a address for 
 Entry 12: Lab 10-1
 
 In this lab I used packet tracer to configure routers to use RIP version 2 so that the networks could ping each other. Then I used simulation mode to look at the packet details from one router to another. I did not run into any problems with this lab.
+
+Entry 13: Week 10 Review Journal
+
+Entry 14: Lab 11-1
+
+In this lab I added VLANS to different switches to create networks throughout a "building". I got all the PC's on their own networks to ping each other and explained why some PC's couldn't ping each other. The reason PC’s on different VLANS cannot ping each other is because they are on different networks. Even though they are all in one building, the VLANS are the different networks and the engineering department is on a different VLAN than the marketing department and the marketing department is on a different VLAN than the engineering department and so on and so forth. 
