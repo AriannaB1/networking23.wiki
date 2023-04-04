@@ -48,8 +48,6 @@ Entry 12: Lab 10-1
 
 In this lab I used packet tracer to configure routers to use RIP version 2 so that the networks could ping each other. Then I used simulation mode to look at the packet details from one router to another. I did not run into any problems with this lab.
 
-Entry 13: Week 10 Review Journal
-
 Entry 14: Lab 11-1
 
 In this lab I added VLANS to different switches to create networks throughout a "building". I got all the PC's on their own networks to ping each other and explained why some PC's couldn't ping each other. To set up a VLAN on a switch is you go to the config tab, you click on the VLAN configure tab, then you put a VLAN number and name in and then add it. Then you have to configure the ports to be on whatever VLAN it needs to be on by clicking on the FastEthernet port you want to change on the switch and change the VLAN to the one you want. Then to configure the switches to be able to connect to each other you need to change the gigabit ports to trunk instead of access. After that you just have to connect the pcs to their respective switches on the correct FastEthernet ports and connect the switches to each other on the correct gigabit ports.
