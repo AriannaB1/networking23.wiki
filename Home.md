@@ -51,3 +51,14 @@ In this lab I used packet tracer to configure routers to use RIP version 2 so th
 Entry 14: Lab 11-1
 
 In this lab I added VLANS to different switches to create networks throughout a "building". I got all the PC's on their own networks to ping each other and explained why some PC's couldn't ping each other. To set up a VLAN on a switch is you go to the config tab, you click on the VLAN configure tab, then you put a VLAN number and name in and then add it. Then you have to configure the ports to be on whatever VLAN it needs to be on by clicking on the FastEthernet port you want to change on the switch and change the VLAN to the one you want. Then to configure the switches to be able to connect to each other you need to change the gigabit ports to trunk instead of access. After that you just have to connect the pcs to their respective switches on the correct FastEthernet ports and connect the switches to each other on the correct gigabit ports.
+
+Entry 15: Lab 12-2
+
+To create a wireless connection between a laptop and a wireless router you need to open the laptop, go to the desktop tab and then click on the PC wireless option. You click 'new' and then name the profile. Then you click advanced setup and leave infrastructure mode on. Then you have to put in the SSID that you created on the router. 
+![image](https://user-images.githubusercontent.com/122931092/231220250-5825e523-a8e3-4e79-b1d4-4098733af648.png)
+leave on the Obtain network settings automatically option.
+![image](https://user-images.githubusercontent.com/122931092/231220480-f334c189-cfef-44a4-bbb3-aa987d5b3fdf.png)
+Change the wireless security to WPA2-Personal.
+![image](https://user-images.githubusercontent.com/122931092/231220789-2c3af809-d314-45f8-8c21-6465ff9f5faa.png)
+Then you have to type in the key you made on the router. After that click save and connect to network and it should connect.
+![image](https://user-images.githubusercontent.com/122931092/231219001-8c4e5ddd-5934-4e2f-86e0-beacc1e5640f.png)
