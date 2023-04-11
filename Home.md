@@ -56,9 +56,12 @@ Entry 15: Lab 12-2
 
 To create a wireless connection between a laptop and a wireless router you need to open the laptop, go to the desktop tab and then click on the PC wireless option. You click 'new' and then name the profile. Then you click advanced setup and leave infrastructure mode on. Then you have to put in the SSID that you created on the router. 
 ![image](https://user-images.githubusercontent.com/122931092/231220250-5825e523-a8e3-4e79-b1d4-4098733af648.png)
+
 leave on the Obtain network settings automatically option.
 ![image](https://user-images.githubusercontent.com/122931092/231220480-f334c189-cfef-44a4-bbb3-aa987d5b3fdf.png)
+
 Change the wireless security to WPA2-Personal.
 ![image](https://user-images.githubusercontent.com/122931092/231220789-2c3af809-d314-45f8-8c21-6465ff9f5faa.png)
+
 Then you have to type in the key you made on the router. After that click save and connect to network and it should connect.
 ![image](https://user-images.githubusercontent.com/122931092/231219001-8c4e5ddd-5934-4e2f-86e0-beacc1e5640f.png)
