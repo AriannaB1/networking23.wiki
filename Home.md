@@ -54,6 +54,21 @@ In this lab I added VLANS to different switches to create networks throughout a 
 
 Entry 15: Lab 12-2
 
+First I had to configure a wireless router. You have to click on the router and click the GUI tab. Then you have to set the Internet connection type to static IP.
+![image](https://user-images.githubusercontent.com/122931092/231222301-b9425211-62d6-4f52-8656-806ec4413c79.png)
+
+Then I went and set the IP address and the default gateway according to what was in the addressing table.
+![image](https://user-images.githubusercontent.com/122931092/231222495-8d3c95b7-812b-47fb-935d-5911c7b16691.png)
+
+Then I had to scroll down to the network setup and set the IP address to the wireless routers LAN address and the subnet mask. I also enabled the DHCP server. then you scroll down and save the settings.
+![image](https://user-images.githubusercontent.com/122931092/231223077-ac24aa73-5277-4951-8433-7c62fdabcfd0.png)
+
+Then I clicked on the wireless tab and set the network mode to Wireless-N Only and changed the SSID to NetworkAB. I then disabled the SSID broadcast.
+![image](https://user-images.githubusercontent.com/122931092/231223701-f1902e9c-3095-4cc8-ae2c-af2e93cb7fe0.png)
+
+Then I clicked the wireless security tab and changed the security mode to WPA2 personal and I configured a passphrase. Then I saved the settings.
+![image](https://user-images.githubusercontent.com/122931092/231224000-08f996ef-53f9-4af0-a9d5-5b982b27c26d.png)
+
 To create a wireless connection between a laptop and a wireless router you need to open the laptop, go to the desktop tab and then click on the PC wireless option. You click 'new' and then name the profile. Then you click advanced setup and leave infrastructure mode on. Then you have to put in the SSID that you created on the router. 
 ![image](https://user-images.githubusercontent.com/122931092/231220250-5825e523-a8e3-4e79-b1d4-4098733af648.png)
 
