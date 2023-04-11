@@ -80,3 +80,5 @@ Change the wireless security to WPA2-Personal.
 
 Then you have to type in the key you made on the router. After that click save and connect to network and it should connect.
 ![image](https://user-images.githubusercontent.com/122931092/231219001-8c4e5ddd-5934-4e2f-86e0-beacc1e5640f.png)
+
+The only trouble I ran into in this lab is I had connected the wired router to the wrong ports on the wireless router and the web server so when I tried to connect to the web server form the laptops it wasn't working. I eventually realized this mistake and switched the connections and it worked. 
