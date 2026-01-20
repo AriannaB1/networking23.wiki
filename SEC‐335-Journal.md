@@ -1,0 +1,1 @@
+Welcome to Sec-335 tech journal!
